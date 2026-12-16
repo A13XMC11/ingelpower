@@ -4,6 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
+import { FACEBOOK_URL, INSTAGRAM_URL } from "@/lib/social-links";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -63,6 +64,7 @@ const organizationJsonLd = {
   },
   areaServed: "EC",
   slogan: "Energía que trasciende",
+  sameAs: [FACEBOOK_URL, INSTAGRAM_URL],
 };
 
 export default function RootLayout({
